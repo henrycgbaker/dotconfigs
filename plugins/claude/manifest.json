@@ -196,6 +196,12 @@
       "method": "symlink",
       "target": ["~/.claude/skills/diagnose-missing-work", ".claude/skills/diagnose-missing-work"],
       "default": true
+    },
+    "didactic-slides": {
+      "source": "plugins/claude/skills/didactic-slides",
+      "method": "symlink",
+      "target": ".claude/skills/didactic-slides",
+      "default": false
     }
   },
   "config": {
