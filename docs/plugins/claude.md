@@ -8,6 +8,7 @@ Manages Claude Code configuration. Catalogued under three categories - `hooks`, 
 |----------|-------|-----------|--------|
 | hooks | `_hook-common` + 14 event hooks | `~/.claude/hooks/<name>.sh` | symlink |
 | skills | `commit`, `squash-merge`, … (9) | `~/.claude/skills/<name>` + `.claude/skills/<name>` | symlink |
+| skills | `didactic-slides` (off by default) | `.claude/skills/<name>` | symlink |
 | config | `settings` | `~/.claude/settings.json` | [merge](../deploy-methods.md#the-settingsjson-case-why-merge-exists) |
 | config | `claude-md` | `~/.claude/CLAUDE.md` | symlink |
 | config | `output-style` | `~/.claude/output-styles/concise-execution.md` | symlink |
@@ -42,6 +43,10 @@ descriptions and Event/Matcher: [ROSTER](../ROSTER.md).
 `/branch-cleanup`, `/pr-create`, `/fix-pr-feedback`, `/diagnose-missing-work` - each a
 `skills/<name>/SKILL.md`. Their dual target deploys them globally **and** lets them be installed
 per-repo.
+
+`/didactic-slides` - the method for teaching decks (clicks, figure builds, layout, handout). Project
+scope only and off by default: set it `true` in a course repo's `.dotconfigs/deploy.json`, then
+`dotconfigs deploy .`.
 
 ## Output style
 
